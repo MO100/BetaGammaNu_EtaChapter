@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HUSA Scholarship — Beta Gamma Nu</title>
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/main_pics/logo/BGN_transparent.png">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .hero-sch {
+      background-image:
+        linear-gradient(180deg, rgba(255,255,255,.0) 0%, rgba(255,255,255,.55) 65%, #fff 100%),
+        url('assets/main_pics/carousel/saturdays.png');
+      --fx: 50%; --fy: 55%;
+      background-size: cover;
+      background-position: var(--fx) var(--fy);
+      min-height: 280px;
+    }
+    .grid { display:grid; grid-template-columns: 1fr .9fr; gap: 18px; }
+    @media (max-width: 900px){ .grid { grid-template-columns: 1fr; } }
+    .steps { counter-reset: step; display:grid; gap:10px; }
+    .steps li { list-style:none; }
+    .steps li .card::before{
+      counter-increment: step; content: counter(step) ".";
+      font-weight: 900; color: var(--brand-dark); margin-right: 6px;
+    }
+    .keydates { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .note { background:#fffdf7; border:1px dashed var(--line); padding: 10px 12px; border-radius: 12px; }
+    .btn { display:inline-flex; align-items:center; gap:10px; padding:12px 18px;
+           background:linear-gradient(135deg, var(--brand), var(--brand-2)); color:#fff;
+           font-weight:800; border:none; border-radius:14px; text-decoration:none; box-shadow:var(--shadow); }
+    .apply-box { text-align:center; }
+    .apply-box .btn { font-size: 1.05rem; }
+  </style>
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brandbar">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/main_pics/logo/BGN_transparent.png" alt="BGN logo" />
+        <div class="brand-text">
+          <div class="brand-name">Beta Gamma Nu</div>
+          <div class="brand-tag">Eta Chapter • Pride | Brotherhood • Respect</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="navrow">
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" id="menuBtn">☰</button>
+      <nav id="nav" aria-label="Primary">
+        <ul class="mainnav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="husa.html">HUSA</a></li>
+          <li><a class="active" href="scholarship.html">Scholarship</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="give" href="#give">Give Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="page-hero hero-sch">
+    <div class="page-hero__content wrap">
+      <h1 class="welcome-title">HUSA Scholarship</h1>
+      <p class="welcome-eyebrow">Supporting first-generation students from farmworking backgrounds</p>
+      <div class="hero-quicklinks">
+        <a class="pill" href="#eligibility">Eligibility</a>
+        <a class="pill" href="#materials">Materials</a>
+        <a class="pill" href="#apply">Apply</a>
+        <a class="pill" href="#winners">Winners</a>
+        <a class="pill" href="#faq">FAQ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main id="main" class="wrap">
+    <!-- Overview -->
+    <section class="section">
+      <div class="grid">
+        <article class="card">
+          <h2 id="eligibility" class="card-title">Eligibility</h2>
+          <ul class="checklist">
+            <li>Incoming <strong>first-generation</strong> freshman (any accredited college or university)</li>
+            <li>Applicant or immediate family comes from a <strong>farmworking background</strong></li>
+            <li>In <strong>good academic standing</strong></li>
+            <li>Demonstrated <strong>financial need</strong></li>
+          </ul>
+
+          <h2 id="materials" class="card-title">What to submit</h2>
+          <ul class="simple">
+            <li>Digital application (Google Form)</li>
+            <li>Most recent <strong>high school transcript</strong></li>
+            <li><strong>500-word personal statement</strong> covering:
+              <ul class="checklist">
+                <li>Your career goals</li>
+                <li>What being a first-gen student means to you</li>
+              </ul>
+            </li>
+            <li><strong>University acceptance letter</strong> (upload or provide proof)</li>
+          </ul>
+
+          <div class="note">
+            Tip: strong statements connect your goals to your community and describe concrete steps you’ll take in college.
+          </div>
+        </article>
+
+        <aside class="card">
+          <h2 class="card-title">Key dates</h2>
+          <div class="keydates">
+            <div class="card">
+              <h3>Applications Open</h3>
+              <p>March 1</p>
+            </div>
+            <div class="card">
+              <h3>Priority Deadline</h3>
+              <p>April 15</p>
+            </div>
+            <div class="card">
+              <h3>Final Deadline</h3>
+              <p>May 1</p>
+            </div>
+          </div>
+
+          <h2 class="card-title" style="margin-top:10px">Selection criteria</h2>
+          <ul class="simple">
+            <li>Eligibility and completeness of materials</li>
+            <li>Quality and clarity of personal statement</li>
+            <li>Academic readiness and community involvement</li>
+            <li>Financial need</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Apply -->
+    <section id="apply" class="section apply-box">
+      <h2 class="section-head">Ready to apply?</h2>
+      <p class="muted">Complete the short form and upload your documents.</p>
+      <p>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSchEz1510s7mFzFveJcI-JhjO6ZRjETpNQH3Y1hGZu_kGgHHA/viewform" target="_blank" rel="noopener">
+          Open Application Form
+        </a>
+      </p>
+      <p class="muted">Questions? Email <a href="mailto:info@betagammanu.org">info@betagammanu.org</a>.</p>
+    </section>
+
+    <!-- Previous Winners (gallery, no lightbox) -->
+    <section id="winners" class="section">
+      <div class="section-head">
+        <h2>Previous Winners</h2>
+      </div>
+
+      <!-- 2025 -->
+      <div class="family-gallery">
+        <h3>2025 Recipients</h3>
+        <div class="gallery-grid">
+          <figure>
+            <img src="assets/winners/2025/winner1.jpg" alt="2025 Winner 1">
+            <figcaption class="muted">Winner 1 — Major/School</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/winners/2025/winner2.jpg" alt="2025 Winner 2">
+            <figcaption class="muted">Winner 2 — Major/School</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/winners/2025/winner3.jpg" alt="2025 Winner 3">
+            <figcaption class="muted">Winner 3 — Major/School</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 2024 -->
+      <div class="family-gallery">
+        <h3>2024 Recipients</h3>
+        <div class="gallery-grid">
+          <figure>
+            <img src="assets/winners/2024/winner1.jpg" alt="2024 Winner 1">
+            <figcaption class="muted">Winner 1 — Major/School</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/winners/2024/winner2.jpg" alt="2024 Winner 2">
+            <figcaption class="muted">Winner 2 — Major/School</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/winners/2024/winner3.jpg" alt="2024 Winner 3">
+            <figcaption class="muted">Winner 3 — Major/School</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- 2023 -->
+      <div class="family-gallery">
+        <h3>2023 Recipients</h3>
+        <div class="gallery-grid">
+          <figure>
+            <img src="assets/winners/2023/winner1.jpg" alt="2023 Winner 1">
+            <figcaption class="muted">Winner 1 — Major/School</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/winners/2023/winner2.jpg" alt="2023 Winner 2">
+            <figcaption class="muted">Winner 2 — Major/School</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/winners/2023/winner3.jpg" alt="2023 Winner 3">
+            <figcaption class="muted">Winner 3 — Major/School</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="section-head"><h2>FAQ</h2></div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">Can undocumented students apply?</summary>
+          <div class="faq-a">Yes. All eligible first-gen students with farmworking backgrounds are encouraged to apply.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Do I need official transcripts?</summary>
+          <div class="faq-a">Unofficial is the only required.</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">How many scholarships are awarded?</summary>
+          <div class="faq-a">This depends on annual fundraising. The goal is one atleast one male and one female will be chosen.</div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap footgrid">
+      <div>
+        <div class="footlogo" aria-hidden="true">
+          <img class="brand-mark" src="assets/main_pics/logo/BGN_transparent.png" alt="BGN logo" />
+        </div>
+        <p class="muted">© <span id="year"></span> Beta Gamma Nu</p>
+        <p>All rights reserved.</p>
+      </div>
+
+      <nav aria-label="Quick links" class="links">
+        <a href="index.html">Home</a>
+        <a href="husa.html">HUSA</a>
+        <a href="scholarship.html">Scholarship</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
